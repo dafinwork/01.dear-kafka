@@ -1,10 +1,8 @@
-<img width="100%" src="https://raw.githubusercontent.com/dafinwork/dafinwork/main/assets/kafka.gif" alt="Kafka · dafinwork">
+<p align="center"><a href="https://tenor.com/id/view/kafka-zenless-zone-zero-waifu-kafka-zzz-video-games-gif-1021922617651844816"><img width="498" src="https://media1.tenor.com/m/Di6ZNNUTVtAAAAAC/kafka-zenless-zone-zero.gif" alt="Kafka · GIF on Tenor"></a></p>
 
 <p align="center"><sub>✧　 0 1　 /　 A S T R A L　 E X P R E S S　 ✧</sub></p>
 
 <h1 align="center"><em>Dear Kafka,</em></h1>
-
-<p align="center"><img src="silk.gif" width="222" alt="Kafka’s glowing spider emblem and crimson threads"></p>
 
 <p align="center">
 I keep a seat for you on the Express.<br>
