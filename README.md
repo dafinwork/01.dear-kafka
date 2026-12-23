@@ -10,7 +10,7 @@ The one by the window, so you can watch the stars.<br>
 I’ll take the one across from you, for the same reason.
 </p>
 
-<p align="center"><em>— Dafin</em></p>
+<p align="center"><em>— finny</em></p>
 
 <p align="center">✧　 <a href="https://github.com/dafinwork/02.after-hours">Listen　⋅　After Hours →</a>　 ✧</p>
 
