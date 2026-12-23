@@ -1,4 +1,4 @@
-<p align="center"><a href="https://tenor.com/id/view/kafka-zenless-zone-zero-waifu-kafka-zzz-video-games-gif-1021922617651844816"><img width="498" src="https://media1.tenor.com/m/Di6ZNNUTVtAAAAAC/kafka-zenless-zone-zero.gif" alt="Kafka · GIF on Tenor"></a></p>
+<p align="center"><a href="https://tenor.com/id/view/kafka-zenless-zone-zero-waifu-kafka-zzz-video-games-gif-1021922617651844816"><img width="498" src="https://media1.tenor.com/m/Di6ZNNUTVtAAAAAd/kafka-zenless-zone-zero.gif" alt="Kafka · GIF on Tenor"></a></p>
 
 <p align="center"><sub>✧　 0 1　 /　 A S T R A L　 E X P R E S S　 ✧</sub></p>
 
